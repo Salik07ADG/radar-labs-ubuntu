@@ -19,3 +19,4 @@ cd lab2 && python3 lab2.py
 - NumPy
 - Matplotlib
 - Ubuntu Linux
+# radar-labs-ubuntu
